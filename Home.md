@@ -54,6 +54,6 @@ We adhere to best practices for coding, documenting, and collaborating to ensure
 
 ## 10. Additional Resources and Tools
 
-- Coding Standards: [Link](#)
-- Style Guides: [Link](#)
-- Tools: A curated list of development, project management, and collaboration tools that Oneseco Media utilizes in its projects.
+- Coding Standards: Coming soon [Link](#)
+- Style Guides: Coming soon [Link](#)
+- Tools: Coming soon (A curated list of development, project management, and collaboration tools that Oneseco Media utilizes in its projects.)
